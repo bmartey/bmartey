@@ -1,6 +1,6 @@
 # Hi, I'm Brian
 
-I build small, secure web apps, and I publish the tools I made along the way. Everything here runs on your own computer, asks before it changes anything, and is MIT licensed.
+Developer in Ghana. I build small, secure web apps, and I publish the tools I made along the way. Everything here runs on your own computer, asks before it changes anything, and is MIT licensed.
 
 ## Tools
 
