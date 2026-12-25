@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="Clean GitHub Copy: Publish a clean copy of a private project">
+<rect x="1" y="1" width="798" height="198" rx="14" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="12" height="198" rx="6" fill="#388BFD"/>
+<circle cx="740" cy="52" r="10" fill="#388BFD"/>
+<text x="48" y="80" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#F0F6FC">Clean GitHub Copy</text>
+<text x="48" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#9198A1">Publish a clean copy of a private project</text>
+<text x="48" y="168" font-family="ui-monospace, Consolas, monospace" font-size="24" fill="#388BFD">bmartey/clean-github-copy →</text>
+</svg>

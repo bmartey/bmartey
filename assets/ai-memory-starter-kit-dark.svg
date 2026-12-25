@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-label="AI Memory Starter Kit: A memory for your AI assistant between chats">
+<rect x="1" y="1" width="798" height="198" rx="14" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="12" height="198" rx="6" fill="#7C5CFF"/>
+<circle cx="740" cy="52" r="10" fill="#7C5CFF"/>
+<text x="48" y="80" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#F0F6FC">AI Memory Starter Kit</text>
+<text x="48" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#9198A1">A memory for your AI assistant between chats</text>
+<text x="48" y="168" font-family="ui-monospace, Consolas, monospace" font-size="24" fill="#7C5CFF">bmartey/ai-memory-starter-kit →</text>
+</svg>
